@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://floodkingfisher.github.io/palworld-base-planner/sitemap.xml

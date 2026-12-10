@@ -1,0 +1,15 @@
+palworld
+palworld-windows
+palworld-offline
+palworld-tool
+palworld-base-windows
+palworld-base-offline
+palworld-base-tool
+base-planner
+base-layout
+palworld-tools
+palworld-build-planner
+palworld-scenario-planner
+palworld-stats-calculator
+palworld-base-planner
+palworld-base-planner-windows
